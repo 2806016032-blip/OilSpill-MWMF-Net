@@ -1,0 +1,14 @@
+# Training and inference. Keep the device-specific PyTorch build.
+torch==2.7.0
+torchvision==0.22.0
+timm==1.0.25
+safetensors
+numpy
+Pillow
+PyYAML
+tqdm
+
+# Static figures, including kernel density estimation
+matplotlib>=3.6
+seaborn>=0.12
+scipy

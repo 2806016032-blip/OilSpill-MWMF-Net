@@ -1,0 +1,28 @@
+data:
+  root: ./data
+  num_workers: 4
+
+train:
+  epochs: 100
+  batch_size: 32
+  weight_decay: 0.0001
+  seed: null
+  resume: null
+
+pretrained:
+  enabled: true
+  path: null
+
+augmentation:
+  horizontal_flip: 0.5
+  rotation: 10
+
+test:
+  batch_size: 32
+  save_predictions: true
+  save_figures: true
+  figure_dpi: 900
+  interactive_report: false
+
+device: auto
+output_dir: ./outputs
